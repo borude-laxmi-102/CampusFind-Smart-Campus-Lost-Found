@@ -1,0 +1,651 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #222;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: #142b4a;
+    color: white;
+}
+
+.navbar h2 span {
+    color: #48c6ef;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar ul a {
+    text-decoration: none;
+    color: white;
+}
+
+.login-btn {
+    background: #48c6ef;
+    color: #142b4a;
+    padding: 10px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    min-height: 420px;
+    background: linear-gradient(120deg, #142b4a, #2879a8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 50px 20px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.buttons a {
+    display: inline-block;
+    padding: 14px 25px;
+    margin: 8px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.lost-btn {
+    background: #ffb84d;
+    color: #222;
+}
+
+.found-btn {
+    background: #ffffff;
+    color: #142b4a;
+}
+
+/* Search */
+.search-section {
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.search-section h2 {
+    margin-bottom: 20px;
+}
+
+.search-section input {
+    width: 50%;
+    max-width: 450px;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.search-section button {
+    padding: 14px 22px;
+    background: #142b4a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* About */
+.about {
+    text-align: center;
+    padding: 45px 20px;
+    background: white;
+}
+
+.about p {
+    max-width: 700px;
+    margin: 18px auto;
+    line-height: 1.7;
+}
+
+/* Features */
+.features {
+    padding: 55px 7%;
+    text-align: center;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.feature-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    flex: 1;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.feature-card h3 {
+    color: #142b4a;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    line-height: 1.5;
+}
+
+/* Footer */
+footer {
+    background: #142b4a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 2;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .feature-container {
+        flex-direction: column;
+    }
+
+    .search-section input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+
+/* Login Page */
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eaf0f8;
+    padding: 20px;
+}
+
+.login-box {
+    background: white;
+    padding: 40px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #00000020;
+    text-align: center;
+}
+
+.login-box h1 {
+    color: #142b4a;
+    margin-bottom: 20px;
+}
+
+.login-box h1 span {
+    color: #48c6ef;
+}
+
+.login-box h2 {
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    margin: 15px 0;
+}
+
+.login-box form {
+    text-align: left;
+}
+
+.login-box label {
+    display: block;
+    margin: 15px 0 8px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 22px;
+    background: #142b4a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.login-box a {
+    color: #1679b8;
+    text-decoration: none;
+}
+
+
+/* Lost and Found Form Design */
+
+.login-box select,
+.login-box textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+}
+
+.login-box textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.login-box input[type="file"] {
+    background: #f5f7fb;
+}
+
+.login-box input:focus,
+.login-box select:focus,
+.login-box textarea:focus {
+    outline: 2px solid #48c6ef;
+    border-color: #48c6ef;
+}
+
+/* Improve Lost Item Form */
+
+.login-box {
+    max-width: 500px;
+    padding: 35px;
+}
+
+.login-box h1 {
+    font-size: 30px;
+}
+
+.login-box h2 {
+    color: #142b4a;
+    margin-bottom: 15px;
+}
+
+.login-box button:hover {
+    background: #2879a8;
+}
+
+.login-box input,
+.login-box select,
+.login-box textarea {
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .login-box {
+        padding: 22px;
+    }
+}
+
+/* Browse Items Page */
+
+.browse-header {
+    text-align: center;
+    padding: 55px 20px;
+    background: #eaf0f8;
+}
+
+.browse-header h1 {
+    color: #142b4a;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.browse-search {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding: 30px 15px;
+    flex-wrap: wrap;
+}
+
+.browse-search input,
+.browse-search select {
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.browse-search button {
+    padding: 13px 25px;
+    background: #142b4a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.items-section {
+    padding: 35px 7%;
+    min-height: 350px;
+}
+
+.items-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.item-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+.item-image {
+    font-size: 55px;
+    text-align: center;
+    padding: 20px;
+    background: #eaf0f8;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.item-card h3 {
+    color: #142b4a;
+    margin-bottom: 12px;
+}
+
+.item-card p {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.lost-status,
+.found-status {
+    display: inline-block;
+    padding: 7px 15px;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.lost-status {
+    background: #ffe0e0;
+    color: #b42318;
+}
+
+.found-status {
+    background: #d9f8e5;
+    color: #16753a;
+}
+
+#noResults {
+    text-align: center;
+    padding: 30px;
+}
+
+@media (max-width: 900px) {
+    .items-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .items-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Item Details Page */
+
+.details-container {
+    min-height: 100vh;
+    background: #eaf0f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.details-card {
+    background: white;
+    width: 100%;
+    max-width: 550px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000020;
+}
+
+.details-card h1 {
+    text-align: center;
+    color: #142b4a;
+    margin-bottom: 20px;
+}
+
+.details-card h2 {
+    text-align: center;
+    color: #142b4a;
+    margin-bottom: 20px;
+}
+
+.details-image {
+    text-align: center;
+    font-size: 90px;
+    background: #eaf0f8;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.details-card p {
+    margin: 18px 0;
+    font-size: 15px;
+}
+
+.details-card button {
+    width: 100%;
+    padding: 13px;
+    background: #142b4a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.details-card button:hover {
+    background: #2879a8;
+}
+
+.details-card a {
+    display: block;
+    text-align: center;
+    color: #0878c9;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .details-card {
+        padding: 22px;
+    }
+}
+
+/* User Dashboard */
+
+.dashboard-header {
+    text-align: center;
+    padding: 45px 20px;
+    background: #eaf0f8;
+}
+
+.dashboard-header h1 {
+    color: #142b4a;
+    margin-bottom: 15px;
+}
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 35px 7%;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+.stat-card h2 {
+    color: #2879a8;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.my-reports {
+    padding: 35px 7%;
+}
+
+.my-reports h2,
+.dashboard-actions h2 {
+    color: #142b4a;
+    margin-bottom: 20px;
+}
+
+.my-reports table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.my-reports th,
+.my-reports td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.my-reports th {
+    background: #142b4a;
+    color: white;
+}
+
+.dashboard-actions {
+    padding: 30px 7%;
+}
+
+.dashboard-actions a {
+    display: inline-block;
+    background: #142b4a;
+    color: white;
+    padding: 12px 20px;
+    margin: 8px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.dashboard-actions a:hover {
+    background: #2879a8;
+}
+
+@media (max-width: 768px) {
+
+    .dashboard-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .my-reports {
+        overflow-x: auto;
+    }
+
+    .my-reports table {
+        min-width: 550px;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.stat-card {
+    background: #eef4ff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.stat-card h3 {
+    color: #333;
+}
+
+.stat-card h2 {
+    color: #2563eb;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #2563eb;
+    color: white;
+}

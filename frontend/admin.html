@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - CampusFind</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="login-box">
+
+        <h1>Admin Dashboard</h1>
+        <p>Smart Campus Lost & Found Management System</p>
+
+        <h2>Admin Overview</h2>
+
+        <div class="dashboard-stats">
+
+            <div class="stat-card">
+                <h3>Total Users</h3>
+                <h2 id="adminTotalUsers">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Items</h3>
+                <h2 id="adminTotalItems">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Active Items</h3>
+                <h2 id="adminActiveItems">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Resolved Items</h3>
+                <h2 id="adminResolvedItems">0</h2>
+            </div>
+
+        </div>
+
+        <h2>Manage Items</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Item Name</th>
+                    <th>Type</th>
+                    <th>Status</th>
+                    <th>Location</th>
+                </tr>
+            </thead>
+
+            <tbody id="adminItemsTable">
+                <tr>
+                    <td colspan="4">Loading items...</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <br>
+
+        <button onclick="logoutUser()">Logout</button>
+
+        <br><br>
+
+        <a href="index.html">Back to Home</a>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Items - CampusFind</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>Campus<span>Find</span></h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="browser-items.html">Browse Items</a></li>
+                <li><a href="report-lost.html">Report Lost</a></li>
+                <li><a href="report-found.html">Report Found</a></li>
+            </ul>
+            <a href="login.html" class="login-btn">Login</a>
+        </nav>
+    </header>
+
+    <section class="browse-header">
+        <h1>Browse Lost & Found Items</h1>
+        <p>Find your missing belongings on campus.</p>
+    </section>
+
+    <section class="browse-search">
+        <input type="text" id="searchInput"
+            placeholder="Search item name...">
+
+        <select id="filterType">
+            <option value="all">All Items</option>
+            <option value="lost">Lost Items</option>
+            <option value="found">Found Items</option>
+        </select>
+
+        <button onclick="filterItems()">Search</button>
+    </section>
+
+    <section class="items-section">
+        <div class="items-container" id="itemsContainer">
+            <p>Loading items...</p>
+        </div>
+
+        <p id="noResults" style="display:none;">
+            No matching items found.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 CampusFind - Smart Campus Lost & Found</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

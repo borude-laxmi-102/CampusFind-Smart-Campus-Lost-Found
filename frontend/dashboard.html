@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard - CampusFind</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>Campus<span>Find</span></h2>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="browse-items.html">Browse Items</a></li>
+                <li><a href="report-lost.html">Report Lost</a></li>
+                <li><a href="report-found.html">Report Found</a></li>
+            </ul>
+
+            <a href="#" class="login-btn" onclick="logoutUser()">Logout</a>
+        </nav>
+    </header>
+
+    <section class="dashboard-header">
+        <h1 id="welcomeMessage">Welcome to Your Dashboard!</h1>
+        <p>Manage your Lost and Found Reports.</p>
+    </section>
+
+    <section class="dashboard-stats">
+        <div class="stat-card">
+            <h2 id="totalReports">0</h2>
+            <p>Total Reports</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="lostItems">0</h2>
+            <p>Lost Items</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="foundItems">0</h2>
+            <p>Found Items</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="resolvedItems">0</h2>
+            <p>Resolved Items</p>
+        </div>
+    </section>
+
+    <section class="my-reports">
+        <h2>My Reports</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Item Name</th>
+                    <th>Type</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="reportsTable">
+                <tr>
+                    <td colspan="4">Loading reports...</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="dashboard-actions">
+        <h2>Quick Actions</h2>
+
+        <a href="report-lost.html">Report Lost Item</a>
+        <a href="report-found.html">Report Found Item</a>
+        <a href="browse-items.html">Browse Items</a>
+    </section>
+
+    <footer>
+        <p>© 2026 CampusFind - Smart Campus Lost & Found</p>
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
